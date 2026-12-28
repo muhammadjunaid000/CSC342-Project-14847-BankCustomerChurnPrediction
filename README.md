@@ -6,7 +6,9 @@ A bank may use a churn estimate to prioritize retention outreach. This project p
 
 [GitHub repository](https://github.com/muhammadjunaid000/CSC342-Project-14847-BankCustomerChurnPrediction)
 
-**Streamlit Community Cloud:** Public deployment pending verification.
+[Open the live Bank Customer Churn Prediction app](https://csc342-14847-bank-churn.streamlit.app/)
+
+Streamlit Community Cloud runs `app.py` on Python 3.11 from the `main` branch of the [deployment fork](https://github.com/Muhammad-Junaid765/CSC342-Project-14847-BankCustomerChurnPrediction). Submitting the default customer profile on the public app returned a 64.7% churn score and the class **Likely to exit** at the 28% cutoff.
 
 ## Data and method
 
