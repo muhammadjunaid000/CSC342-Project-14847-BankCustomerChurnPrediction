@@ -1,0 +1,70 @@
+{
+  "numeric": {
+    "CreditScore": {
+      "median": 651.0,
+      "mean": 650.2021428571428,
+      "scale": 97.63622642080078
+    },
+    "Age": {
+      "median": 37.0,
+      "mean": 39.037571428571425,
+      "scale": 10.559093025947458
+    },
+    "Tenure": {
+      "median": 5.0,
+      "mean": 5.042285714285715,
+      "scale": 2.9069248215885026
+    },
+    "Balance": {
+      "median": 97729.66,
+      "mean": 77167.37348000001,
+      "scale": 62210.849560221446
+    },
+    "NumOfProducts": {
+      "median": 1.0,
+      "mean": 1.5267142857142857,
+      "scale": 0.5856625586914885
+    },
+    "EstimatedSalary": {
+      "median": 101505.38,
+      "mean": 100543.12778714286,
+      "scale": 57509.50635032638
+    }
+  },
+  "flags": {
+    "HasCrCard": 1,
+    "IsActiveMember": 1
+  },
+  "categories": {
+    "Geography": {
+      "mode": "France",
+      "levels": [
+        "France",
+        "Germany",
+        "Spain"
+      ]
+    },
+    "Gender": {
+      "mode": "Male",
+      "levels": [
+        "Female",
+        "Male"
+      ]
+    }
+  },
+  "feature_names": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary",
+    "HasCrCard",
+    "IsActiveMember",
+    "Geography=France",
+    "Geography=Germany",
+    "Geography=Spain",
+    "Gender=Female",
+    "Gender=Male"
+  ]
+}

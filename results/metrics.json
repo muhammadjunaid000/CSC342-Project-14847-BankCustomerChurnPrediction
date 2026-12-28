@@ -1,0 +1,149 @@
+{
+  "winner": "Dropout",
+  "threshold": 0.28,
+  "test": {
+    "accuracy": 0.8386666666666667,
+    "precision": 0.5929203539823009,
+    "recall": 0.659016393442623,
+    "f1": 0.6242236024844721,
+    "auc": 0.8675793950202346,
+    "matrix": [
+      [
+        1057,
+        138
+      ],
+      [
+        104,
+        201
+      ]
+    ]
+  },
+  "configs": [
+    {
+      "name": "Baseline",
+      "dropout": 0.0,
+      "threshold": 0.27,
+      "parameters": 993,
+      "epochs": 40,
+      "best_epoch": 32,
+      "val_loss": 0.3543042540550232,
+      "seconds": 11.584185800049454,
+      "accuracy": 0.8273333333333334,
+      "precision": 0.5689149560117303,
+      "recall": 0.6339869281045751,
+      "f1": 0.5996908809891809,
+      "auc": 0.8495445637774932,
+      "matrix": [
+        [
+          1047,
+          147
+        ],
+        [
+          112,
+          194
+        ]
+      ]
+    },
+    {
+      "name": "Dropout",
+      "dropout": 0.2,
+      "threshold": 0.28,
+      "parameters": 993,
+      "epochs": 38,
+      "best_epoch": 30,
+      "val_loss": 0.3495677411556244,
+      "seconds": 8.270928000099957,
+      "accuracy": 0.8366666666666667,
+      "precision": 0.5921450151057401,
+      "recall": 0.6405228758169934,
+      "f1": 0.6153846153846154,
+      "auc": 0.8539566021830284,
+      "matrix": [
+        [
+          1059,
+          135
+        ],
+        [
+          110,
+          196
+        ]
+      ]
+    }
+  ],
+  "split": {
+    "train": {
+      "rows": 7000,
+      "exits": 1426
+    },
+    "validation": {
+      "rows": 1500,
+      "exits": 306
+    },
+    "test": {
+      "rows": 1500,
+      "exits": 305
+    }
+  },
+  "raw_rows": 10000,
+  "columns": 14,
+  "exact_duplicates": 0,
+  "missing": 0,
+  "exits": 2037,
+  "features": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary",
+    "HasCrCard",
+    "IsActiveMember",
+    "Geography=France",
+    "Geography=Germany",
+    "Geography=Spain",
+    "Gender=Female",
+    "Gender=Male"
+  ],
+  "kaggle_csv_sha256": "3996cd1fa372e0db0cd9c0ebac35bbd4e8e3c65fb942bb010c826e7b1eeef0a0",
+  "examples": [
+    {
+      "CreditScore": 619,
+      "Age": 42,
+      "Tenure": 2,
+      "Balance": 0.0,
+      "NumOfProducts": 1,
+      "EstimatedSalary": 101348.88,
+      "HasCrCard": 1,
+      "IsActiveMember": 1,
+      "Geography": "France",
+      "Gender": "Female",
+      "Exited": 1
+    },
+    {
+      "CreditScore": 608,
+      "Age": 41,
+      "Tenure": 1,
+      "Balance": 83807.86,
+      "NumOfProducts": 1,
+      "EstimatedSalary": 112542.58,
+      "HasCrCard": 0,
+      "IsActiveMember": 1,
+      "Geography": "Spain",
+      "Gender": "Female",
+      "Exited": 0
+    },
+    {
+      "CreditScore": 502,
+      "Age": 42,
+      "Tenure": 8,
+      "Balance": 159660.8,
+      "NumOfProducts": 3,
+      "EstimatedSalary": 113931.57,
+      "HasCrCard": 1,
+      "IsActiveMember": 0,
+      "Geography": "France",
+      "Gender": "Female",
+      "Exited": 1
+    }
+  ]
+}
